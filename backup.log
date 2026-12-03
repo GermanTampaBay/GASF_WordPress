@@ -3418,3 +3418,23 @@ Total: 40 pages
 Exporting crontab...
   crontab.txt
 Committing to GitHub...
+[main d1c088b] Backup: 2026-12-02 02:00:02
+ 1 file changed, 20 insertions(+)
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.
+remote: This repository moved. Please use the new location:        
+remote:   git@github.com:GermanTampaBay/GASF_WordPress.git        
+To github.com:flinchbot/GASF_WordPress.git
+   58569f7..d1c088b  main -> main
+Pushed to GitHub successfully.
+=== Done ===
+=== GASF WordPress Backup — 2026-12-03 02:00:01 ===
+Exporting CSS...
+  so-css-hoot-du-premium.css
+Exporting theme files...
+  (single-mec-events.php retired — removed from backup)
+Exporting pages...
+Total: 40 pages
+Exporting crontab...
+  crontab.txt
+Committing to GitHub...
