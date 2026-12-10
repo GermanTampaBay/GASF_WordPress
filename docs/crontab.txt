@@ -5,3 +5,8 @@
 
 0 * * * * cd /home4/germanta/public_html && /usr/local/bin/wp gasf-crm sync --quiet
 
+# Remove Mollie B ticket block after the 7 Jan 2027 concert (server is MST; 21:35 = 11:35 PM Eastern). Deletes these lines itself. # gasf-promo-mollie
+35 21-23 7 1 * cd /home4/germanta/public_html && /usr/local/bin/php /usr/local/bin/wp eval-file /home4/germanta/gasf-promo-mollie-remove.php >> /home4/germanta/gasf-promo-mollie.log 2>&1 && crontab -l | grep -v gasf-promo-mollie | crontab - # gasf-promo-mollie
+
+35 * 8 1 * cd /home4/germanta/public_html && /usr/local/bin/php /usr/local/bin/wp eval-file /home4/germanta/gasf-promo-mollie-remove.php >> /home4/germanta/gasf-promo-mollie.log 2>&1 && crontab -l | grep -v gasf-promo-mollie | crontab - # gasf-promo-mollie
+
